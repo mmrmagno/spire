@@ -24,7 +24,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: kb
-          image: ghcr.io/mmrmagno/kb:latest@sha256:6f5880df8525159e0c24c15afc54a13239fb2a104d0d0dd57f8764ec5e133247
+          image: ghcr.io/mmrmagno/kb:latest@sha256:c94334f7ba71cbfb11a8dfb4bd1ab71429a7608a193c249dcf5861da87272cad
           ports:
             - name: http
               containerPort: 8080
